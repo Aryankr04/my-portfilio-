@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aryan Kumar | Software Developer &amp; AI Systems Engineer</title>
+  <!-- Modern SVG Brand Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%23050814'/><text x='50%' y='64%' font-size='48' font-weight='900' font-family='sans-serif' fill='%230EA5E9' text-anchor='middle'>AK</text></svg>">
+
+  <!-- Primary SEO & Social Meta Tags -->
+  <meta name="description"
+    content="Official portfolio of Aryan Kumar — Software Developer specializing in C/C++, AI-ML, and Full-Stack Engineering. Verified Google, Oracle, and SEBI credentials.">
+  <meta name="author" content="Aryan Kumar">
+  <meta name="theme-color" content="#040816">
+
+  <!-- Open Graph / WhatsApp / LinkedIn Preview Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aryan Kumar — Software Developer &amp; AI Systems Engineer">
+  <meta property="og:description"
+    content="Explore verified Google AI-ML &amp; Oracle SQL credentials, C/C++ architecture, and real-world projects of Aryan Kumar.">
+  <meta property="og:image" content="assets/profile.jpg">
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aryan Kumar — Software Developer &amp; AI Systems Engineer">
+  <meta name="twitter:description"
+    content="Explore verified Google AI-ML &amp; Oracle SQL credentials, C/C++ architecture, and real-world projects of Aryan Kumar.">
+  <meta name="twitter:image" content="assets/profile.jpg">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+    rel="stylesheet">
+  <script>document.documentElement.classList.add('js-enabled');</script>
+</head>
+
+<body>
+
+  <!-- Top Reading Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+  <!-- Vintage Vignette Side Shadow Overlay -->
+  <div class="vintage-vignette" aria-hidden="true"></div>
+
+  <!-- Background Animated Mesh Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Ambient Light Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="glow-orb orb-3"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Aryan Kumar - Home">
+        Aryan <span class="gold-text">Kumar</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#my-work" class="nav-link">My Work</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#resume" class="nav-link" id="navResumeBtn">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-sm btn-primary">Hire Me</a>
+        <button class="mobile-toggle" id="menuToggle" aria-label="Toggle Navigation">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-content">
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Hi, I'm <span class="hero-name-ios">Aryan Kumar</span>
+          </h1>
+
+          <div class="typewriter-container">
+            <span class="typewriter-prefix">Specialized in:</span>
+            <span class="typewriter-text" id="typewriter"></span>
+            <span class="cursor-blink"></span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#my-work" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#resume" class="btn btn-outline" id="heroResumeBtn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+              </svg>
+              <span>View Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+          </div>
+
+          <div class="hero-quick-stats">
+            <div class="stat-item">
+              <span class="stat-number" data-target="10">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects & Apps</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number" data-target="100">0</span><span class="stat-plus">%</span>
+              <span class="stat-label">Commitment</span>
+            </div>
+            <div class="stat-item stat-fresher-col">
+              <div class="stat-fresher-pill">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span>Fresher</span>
+              </div>
+              <span class="stat-label">Immediate Joiner</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Graphic / Avatar Card -->
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-glow"></div>
+            <div class="avatar-card">
+              <div class="avatar-frame">
+                <img src="assets/profile.jpg" alt="Aryan Kumar" class="avatar-img" id="avatarImg">
+              </div>
+              <div class="avatar-role-badge">
+                <svg class="role-badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <span>Software Developer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Bridging Code and Visual Elegance</h2>
+        <p class="section-subtitle">
+          I am a Software Developer with hands-on experience building high-performance systems and data solutions
+          using C, C++, Python, AI-ML architectures, and SQL.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="feature-card glass-card feature-card-google">
+          <div class="feature-icon icon-cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+              <line x1="14" y1="4" x2="10" y2="20"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">C / C++ Programming</h3>
+          <p class="feature-text">
+            Engineering robust software systems, high-performance algorithms, and memory architectures using C &amp;
+            C++, integrated with modern AI-ML computational logic.
+          </p>
+
+          <!-- Google Developers AI-ML Certificate Section -->
+          <div class="cert-mini-box" id="googleCertWidget">
+            <div class="cert-mini-head">
+              <div class="cert-badge-pill">
+                <span class="cert-gold-star">★</span>
+                <span>AI-ML Certificate • Google for Developers</span>
+              </div>
+              <span class="cert-status-tag">Verified Credential</span>
+            </div>
+
+            <!-- Interactive Certificate Thumbnail Card (Click to preview) -->
+            <div class="cert-thumb-card" id="openGoogleCertBtn" role="button" tabindex="0"
+              aria-label="Preview Google AI-ML Virtual Internship Certificate">
+              <div class="cert-thumb-preview">
+                <div class="cert-thumb-img-wrap cert-thumb-icon-wrap icon-google-wrap">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                  </svg>
+                </div>
+                <div class="cert-thumb-meta">
+                  <span class="cert-thumb-kicker">Official AI-ML Credential • EduSkills &amp; AICTE</span>
+                  <span class="cert-thumb-title">AI-ML Virtual Internship Certificate</span>
+                  <span class="cert-thumb-sub">ID: 4619af18c71144a054ce • Grade O (90-100)</span>
+                </div>
+              </div>
+              <div class="cert-thumb-hover-overlay">
+                <span class="cert-zoom-bubble">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Click to Preview AI-ML Certificate</span>
+                </span>
+              </div>
+            </div>
+
+            <button type="button" class="cert-action-btn" id="btnGoogleCertPreview">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Preview AI-ML Certificate</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="feature-card glass-card feature-card-sql">
+          <div class="feature-icon icon-cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Database & SQL</h3>
+          <p class="feature-text">
+            Hands-on database architecture, designing relational schemas, writing complex queries, and data integrity.
+          </p>
+
+          <!-- SQL Certificate Section -->
+          <div class="cert-mini-box" id="sqlCertWidget">
+            <div class="cert-mini-head">
+              <div class="cert-badge-pill">
+                <span class="cert-gold-star">★</span>
+                <span>Oracle Academy</span>
+              </div>
+              <span class="cert-status-tag">Award of Completion</span>
+            </div>
+
+            <!-- Interactive Certificate Thumbnail Card (Click to preview) -->
+            <div class="cert-thumb-card" id="openCertBtn" role="button" tabindex="0"
+              aria-label="Preview Oracle SQL Certificate">
+              <div class="cert-thumb-preview">
+                <div class="cert-thumb-img-wrap">
+                  <img src="assets/sql-certificate.jpg" alt="Oracle Academy SQL Certificate" class="cert-thumb-img">
+                </div>
+                <div class="cert-thumb-meta">
+                  <span class="cert-thumb-kicker">Oracle Academy</span>
+                  <span class="cert-thumb-title">Database Programming with SQL</span>
+                  <span class="cert-thumb-sub">Award of Completion • Galgotias Univ</span>
+                </div>
+              </div>
+              <div class="cert-thumb-hover-overlay">
+                <span class="cert-zoom-bubble">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Click to Preview Certificate</span>
+                </span>
+              </div>
+            </div>
+
+            <button type="button" class="cert-action-btn" id="btnCertPreview">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Preview Certificate & PDF</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="feature-card glass-card feature-card-sebi">
+          <div class="feature-icon icon-emerald">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Collaborative Team Projects</h3>
+          <p class="feature-text">
+            Excelling in cross-functional team environments with Git workflows, code reviews, and agile problem solving.
+          </p>
+
+          <!-- NISM & SEBI Financial Literacy Certificate Section -->
+          <div class="cert-mini-box" id="sebiCertWidget">
+            <div class="cert-mini-head">
+              <div class="cert-badge-pill">
+                <span class="cert-gold-star">★</span>
+                <span>NISM & SEBI</span>
+              </div>
+              <span class="cert-status-tag">National Certificate</span>
+            </div>
+
+            <!-- Interactive Certificate Thumbnail Card (Click to preview) -->
+            <div class="cert-thumb-card" id="openSebiCertBtn" role="button" tabindex="0"
+              aria-label="Preview SEBI Financial Literacy Certificate">
+              <div class="cert-thumb-preview">
+                <div class="cert-thumb-img-wrap cert-thumb-icon-wrap icon-sebi-wrap">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <line x1="7" y1="8" x2="17" y2="8" />
+                    <line x1="7" y1="12" x2="17" y2="12" />
+                    <line x1="7" y1="16" x2="12" y2="16" />
+                  </svg>
+                </div>
+                <div class="cert-thumb-meta">
+                  <span class="cert-thumb-kicker">NISM & SEBI</span>
+                  <span class="cert-thumb-title">Financial Literacy Program</span>
+                  <span class="cert-thumb-sub">National Certification • 2024</span>
+                </div>
+              </div>
+              <div class="cert-thumb-hover-overlay">
+                <span class="cert-zoom-bubble">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Click to Preview Certificate</span>
+                </span>
+              </div>
+            </div>
+
+            <button type="button" class="cert-action-btn" id="btnSebiCertPreview">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+              <span>Preview Credential</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Work / Featured Creations Section -->
+    <section class="section my-work-section" id="my-work">
+      <div id="projects" style="position: absolute; top: -100px;"></div>
+      <div class="section-header">
+        <span class="section-tag">Featured Creations</span>
+        <h2 class="section-title">My Work</h2>
+        <p class="section-subtitle">Real-world software systems, live city data dashboards, and full-stack web
+          applications.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Work 1: Software for Checking Current Weather Data of Cities -->
+        <article class="project-card glass-card" data-project="1">
+          <div class="project-media">
+            <img src="assets/projects/weather-app.jpg" alt="Software for Checking Current Weather Data of Cities"
+              class="project-img">
+            <div class="project-badge">Weather & Live Data</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Software for Checking Current Weather Data of Cities</h3>
+            <p class="project-desc">
+              High-performance dark-glass dashboard monitoring real-time global city weather, hourly temperature curves,
+              7-day multi-city forecasts, and atmospheric telemetry.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Weather API</span>
+              <span class="tech-tag">Live Telemetry</span>
+              <span class="tech-tag">Glassmorphic UI</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="project-link open-project-btn" data-project="1">
+                <span>Explore Showcase</span>
+                <svg class="project-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 2: AI Powered Mobile Banking Fraud Detection -->
+        <article class="project-card glass-card" data-project="2">
+          <div class="project-media">
+            <img src="assets/projects/banking-fraud-app.jpg" alt="AI Powered Mobile Banking Fraud Detection"
+              class="project-img">
+            <div class="project-badge">AI & Mobile Banking</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI Powered Mobile Banking Fraud Detection</h3>
+            <p class="project-desc">
+              Intelligent mobile banking application engineered with real-time AI fraud detection, transaction risk
+              scoring, and biometric security systems.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Machine Learning</span>
+              <span class="tech-tag">Mobile Banking</span>
+              <span class="tech-tag">MySQL</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="project-link open-project-btn" data-project="2">
+                <span>Explore Showcase</span>
+                <svg class="project-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 3: E-Commerce Product Page with Cart & Payment Integration -->
+        <article class="project-card glass-card" data-project="3">
+          <div class="project-media">
+            <img src="assets/projects/ecommerce-app.jpg" alt="E-Commerce Product Page with Cart & Payment Integration"
+              class="project-img">
+            <div class="project-badge">E-Commerce & Payments</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">E-Commerce Product Page with Cart & Payment Integration</h3>
+            <p class="project-desc">
+              Modern, responsive e-commerce platform featuring dynamic product showcase, real-time cart state
+              management, streamlined checkout flow, and secure payment integration.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Cart System</span>
+              <span class="tech-tag">Payment Gateway</span>
+              <span class="tech-tag">REST API</span>
+              <span class="tech-tag">Responsive UI</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="project-link open-project-btn" data-project="3">
+                <span>Explore Showcase</span>
+                <svg class="project-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Work 4: Real-Time Chat Application -->
+        <article class="project-card glass-card" data-project="4">
+          <div class="project-media">
+            <img src="assets/projects/chat-app.jpg" alt="Real-Time Chat Application" class="project-img">
+            <div class="project-badge">WebSockets & Real-Time</div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Real-Time Chat Application</h3>
+            <p class="project-desc">
+              Enterprise-grade real-time messaging application featuring encrypted peer session negotiation, instant
+              WebRTC communication, group channels, and private community governance.
+            </p>
+            <div class="tech-tags">
+              <span class="tech-tag">WebRTC</span>
+              <span class="tech-tag">WebSockets</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Real-Time Chat</span>
+              <span class="tech-tag">Encryption</span>
+            </div>
+            <div class="project-links">
+              <button type="button" class="project-link open-project-btn" data-project="4">
+                <span>Explore Showcase</span>
+                <svg class="project-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="section-header">
+        <span class="section-tag">Interactive Tech Orbit</span>
+        <h2 class="section-title">Technologies I Master</h2>
+        <p class="section-subtitle">Bridging engineering excellence, modern full-stack architectures, and intuitive
+          digital experiences.</p>
+      </div>
+
+      <div class="skills-box-container">
+        <!-- Modern Showcase Box Container -->
+        <div class="skills-showcase-box glass-card" id="skillsBox">
+          <!-- Top Control & Category Bar -->
+          <div class="skills-box-top-bar">
+            <div class="skills-live-indicator">
+              <span class="live-pulse-dot"></span>
+              <span class="live-indicator-text"></span>
+            </div>
+            <div class="skills-category-pills">
+              <span class="skill-cat-pill active">⚡ All Technologies</span>
+              <span class="skill-cat-pill">🌐 Frontend</span>
+              <span class="skill-cat-pill">⚙️ Backend</span>
+              <span class="skill-cat-pill">🗄️ Database & Cloud</span>
+            </div>
+          </div>
+
+          <!-- Central Revolving Orbit Stage -->
+          <div class="skills-orbit-stage" id="skillsOrbitStage">
+            <!-- Center Core Tech Hub -->
+            <div class="orbit-center-hub">
+              <div class="center-hub-inner">
+                <span class="hub-icon">💻</span>
+                <span class="hub-title">Tech Stack</span>
+                <span class="hub-sub">Aryan Kumar</span>
+              </div>
+              <div class="hub-pulse-ring"></div>
+            </div>
+
+            <!-- Revolving Small Skill Sections / Cards -->
+            <div class="revolving-skill-item" data-index="0" data-category="frontend">
+              <span class="skill-item-icon">⚡</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Modern JS (ES6+)</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 94%;"></div>
+                  <span class="meter-text">94%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="1" data-category="frontend">
+              <span class="skill-item-icon">⚛️</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">React.js & Redux</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 92%;"></div>
+                  <span class="meter-text">92%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="2" data-category="backend">
+              <span class="skill-item-icon">🐍</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Python & Core</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 88%;"></div>
+                  <span class="meter-text">88%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="3" data-category="database">
+              <span class="skill-item-icon">🗄️</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">SQL & MySQL</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 90%;"></div>
+                  <span class="meter-text">90%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="4" data-category="backend">
+              <span class="skill-item-icon">☕</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Java & OOPs</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 88%;"></div>
+                  <span class="meter-text">88%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="5" data-category="frontend">
+              <span class="skill-item-icon">🌐</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">HTML5 & CSS3</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 95%;"></div>
+                  <span class="meter-text">95%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="6" data-category="frontend">
+              <span class="skill-item-icon">🎨</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">UI/UX & Figma</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 93%;"></div>
+                  <span class="meter-text">93%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="7" data-category="backend">
+              <span class="skill-item-icon">🚀</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Git & GitHub</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 91%;"></div>
+                  <span class="meter-text">91%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="8" data-category="database">
+              <span class="skill-item-icon">☁️</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Cloud & APIs</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 87%;"></div>
+                  <span class="meter-text">87%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="revolving-skill-item" data-index="9" data-category="backend">
+              <span class="skill-item-icon">⚙️</span>
+              <div class="skill-item-info">
+                <span class="skill-item-name">Web Architecture</span>
+                <div class="skill-item-meter">
+                  <div class="meter-fill" style="width: 90%;"></div>
+                  <span class="meter-text">90%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Categories & Competencies Strip -->
+          <div class="skills-box-bottom-strip">
+            <div class="box-stat-col">
+              <span class="box-stat-icon">💻</span>
+              <div class="box-stat-meta">
+                <span class="box-stat-label">Frontend Engineering</span>
+                <span class="box-stat-val">React.js, Modern ES6+, Responsive CSS3</span>
+              </div>
+            </div>
+            <div class="box-stat-col">
+              <span class="box-stat-icon">⚙️</span>
+              <div class="box-stat-meta">
+                <span class="box-stat-label">Backend Architecture</span>
+                <span class="box-stat-val">Python, Core Java, RESTful Web APIs</span>
+              </div>
+            </div>
+            <div class="box-stat-col">
+              <span class="box-stat-icon">🗄️</span>
+              <div class="box-stat-meta">
+                <div class="box-stat-header-row">
+                  <span class="box-stat-label">Databases & Cloud</span>
+                  <button type="button" class="cert-pill-link" id="skillsSqlCertBtn">📜 Oracle SQL Certificate</button>
+                </div>
+                <span class="box-stat-val">MySQL, SQL, Git & Cloud Deployments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something Brilliant</h2>
+        <p class="section-subtitle">Connect directly through email, LinkedIn, or phone for collaborations and
+          opportunities.</p>
+      </div>
+
+      <!-- Direct Contact Channels -->
+      <div class="contact-channels-grid">
+        <!-- Email Channel -->
+        <a href="mailto:Aryankumar161104@gmail.com" class="channel-card glass-card" id="emailChannelCard"
+          title="Click to email or copy address">
+          <div class="channel-icon-wrap icon-mail">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </div>
+          <div class="channel-info">
+            <span class="channel-label">Email Me</span>
+            <span class="channel-val">Aryankumar161104@gmail.com</span>
+          </div>
+          <span class="channel-action copy-icon-action" id="copyEmailBtn" title="Copy Email">📋</span>
+        </a>
+
+        <!-- LinkedIn Channel -->
+        <a href="https://www.linkedin.com/in/aryankumar004" target="_blank" rel="noopener noreferrer"
+          class="channel-card glass-card">
+          <div class="channel-icon-wrap icon-linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+            </svg>
+          </div>
+          <div class="channel-info">
+            <span class="channel-label">LinkedIn</span>
+            <span class="channel-val">linkedin.com/in/aryankumar004</span>
+          </div>
+          <span class="channel-action">&rarr;</span>
+        </a>
+
+        <!-- Phone Channel -->
+        <a href="tel:+919931410789" class="channel-card glass-card">
+          <div class="channel-icon-wrap icon-phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </div>
+          <div class="channel-info">
+            <span class="channel-label">Call / Phone</span>
+            <span class="channel-val">+91 99314 10789</span>
+          </div>
+          <span class="channel-action">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-text">Designed & Built with Passion by <span class="gold-text">Aryan Kumar</span></span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="mailto:Aryankumar161104@gmail.com" class="social-icon-btn" aria-label="Email Aryan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/aryankumar004" target="_blank" rel="noopener noreferrer"
+          class="social-icon-btn" aria-label="LinkedIn Profile">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+          </svg>
+        </a>
+        <a href="tel:+919931410789" class="social-icon-btn" aria-label="Call Aryan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer-copy">
+        &copy; 2026 Aryan Kumar. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- iOS Frosted Glass Project Modal Sheet -->
+  <div class="ios-modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="ios-modal-sheet">
+      <!-- iOS Pill Handle -->
+      <div class="ios-handle-bar"></div>
+
+      <!-- Close Circle Button -->
+      <button class="ios-close-btn" id="closeModalBtn" aria-label="Close Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Content Body -->
+      <div class="ios-modal-body">
+        <div class="ios-modal-media">
+          <img src="" alt="Project Preview" id="modalImg" class="ios-modal-img">
+          <span class="ios-modal-badge" id="modalBadge">AI Platform</span>
+        </div>
+
+        <div class="ios-modal-info">
+          <h3 class="ios-modal-title" id="modalTitle">Nexus AI Analytics</h3>
+          <p class="ios-modal-desc" id="modalDesc">
+            Real-time telemetry and predictive AI inference dashboard...
+          </p>
+
+          <div class="ios-modal-tags" id="modalTags">
+            <!-- Dynamic tags -->
+          </div>
+
+          <div class="ios-modal-actions">
+            <a href="#contact" class="btn btn-primary ios-btn-action" id="modalContactBtn">
+              <span>Discuss Project</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline ios-btn-dismiss" id="modalDismissBtn">Dismiss</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS Frosted Glass Resume Modal Sheet -->
+  <div class="ios-modal-backdrop resume-modal-backdrop" id="resumeModal" aria-hidden="true">
+    <div class="ios-modal-sheet resume-modal-sheet">
+      <!-- iOS Pill Handle -->
+      <div class="ios-handle-bar"></div>
+
+      <!-- Close Circle Button -->
+      <button class="ios-close-btn" id="closeResumeModalBtn" aria-label="Close Resume Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Header -->
+      <div class="resume-modal-top">
+        <div class="resume-modal-title-group">
+          <span class="modal-subtag">Curriculum Vitae</span>
+          <h3 class="resume-modal-heading">Aryan Kumar — Official Resume</h3>
+        </div>
+        <div class="resume-modal-top-actions">
+          <a href="assets/Aryan_Kumar_Resume.pdf" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline btn-sm">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>Open in Tab</span>
+          </a>
+          <a href="assets/Aryan_Kumar_Resume.pdf" download="Aryan_Kumar_Resume.pdf" class="btn btn-primary btn-sm">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Resume View Switcher (Interactive Digital CV vs Raw PDF) -->
+      <div class="resume-view-switcher">
+        <button type="button" class="view-switch-btn active" id="btnViewDigital">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="switch-btn-icon">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Interactive Digital CV</span>
+        </button>
+        <button type="button" class="view-switch-btn" id="btnViewPdf">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="switch-btn-icon">
+            <path d="M4 4v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6H6a2 2 0 0 0-2 2z"></path>
+            <path d="M14 2v6h6"></path>
+          </svg>
+          <span>PDF Document</span>
+        </button>
+      </div>
+
+      <!-- Main Frame: Interactive Digital View (Default & 100% Reliable) + PDF View -->
+      <div class="resume-modal-frame">
+        <!-- Interactive High-Fidelity Resume Document -->
+        <div class="resume-digital-view" id="resumeDigitalView">
+          <div class="resume-cv-paper">
+            <!-- CV Header -->
+            <header class="cv-header">
+              <div class="cv-header-main">
+                <h1 class="cv-name">Aryan Kumar</h1>
+                <p class="cv-headline">Software Developer • BCA Graduate ('27) • Tech Innovator</p>
+              </div>
+              <div class="cv-contacts">
+                <a href="mailto:Aryankumar161104@gmail.com" class="cv-contact-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  </svg>
+                  <span>Aryankumar161104@gmail.com</span>
+                </a>
+                <a href="tel:+919931410789" class="cv-contact-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span>+91 9931410789</span>
+                </a>
+                <span class="cv-contact-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Greater Noida, India</span>
+                </span>
+                <a href="https://www.linkedin.com/in/aryankumar004" target="_blank" rel="noopener noreferrer"
+                  class="cv-contact-pill">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                  </svg>
+                  <span>linkedin.com/in/aryankumar004</span>
+                </a>
+              </div>
+            </header>
+
+            <!-- Profile Summary -->
+            <section class="cv-section">
+              <h2 class="cv-section-title">
+                <span class="cv-sec-icon">👤</span> Profile & Career Objective
+              </h2>
+              <p class="cv-text">
+                To obtain a responsible, challenging, and rewarding position in a software development organization
+                where I can utilize the extensive knowledge I am gaining in my course. Strong in web development,
+                design, and integration with intuitive problem-solving skills. Proficient in C++, HTML, JavaScript,
+                Python, and SQL.
+              </p>
+            </section>
+
+            <!-- Education -->
+            <section class="cv-section">
+              <h2 class="cv-section-title">
+                <span class="cv-sec-icon">🎓</span> Education
+              </h2>
+              <div class="cv-timeline">
+                <div class="cv-item">
+                  <div class="cv-item-head">
+                    <h3 class="cv-item-title">Bachelor of Computer Applications (BCA)</h3>
+                    <span class="cv-item-badge">8.38 SGPA (Pursuing)</span>
+                  </div>
+                  <div class="cv-item-sub">Galgotias University • 2024 – 2027</div>
+                </div>
+
+                <div class="cv-item">
+                  <div class="cv-item-head">
+                    <h3 class="cv-item-title">Intermediate of Science (12th)</h3>
+                    <span class="cv-item-badge">75%+</span>
+                  </div>
+                  <div class="cv-item-sub">BSEB, S.N. Sinha College • 2021 – 2023</div>
+                </div>
+
+                <div class="cv-item">
+                  <div class="cv-item-head">
+                    <h3 class="cv-item-title">Matriculation (10th)</h3>
+                    <span class="cv-item-badge">60%+</span>
+                  </div>
+                  <div class="cv-item-sub">CBSE, B.L.I.A. Public School • 2020 – 2021</div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section class="cv-section">
+              <h2 class="cv-section-title">
+                <span class="cv-sec-icon">💻</span> Technical Skills
+              </h2>
+              <div class="cv-skills-grid">
+                <div class="cv-skill-category">
+                  <span class="cv-cat-label">Programming Languages:</span>
+                  <div class="cv-tags">
+                    <span class="cv-tag">C</span>
+                    <span class="cv-tag">C++</span>
+                    <span class="cv-tag">Python</span>
+                    <span class="cv-tag">JavaScript (ES6+)</span>
+                    <span class="cv-tag">Java</span>
+                  </div>
+                </div>
+                <div class="cv-skill-category">
+                  <span class="cv-cat-label">Web Technologies:</span>
+                  <div class="cv-tags">
+                    <span class="cv-tag">HTML5</span>
+                    <span class="cv-tag">CSS3</span>
+                    <span class="cv-tag">JavaScript</span>
+                    <span class="cv-tag">(Python)</span>
+                    <span class="cv-tag">PHP</span>
+                  </div>
+                </div>
+                <div class="cv-skill-category">
+                  <span class="cv-cat-label">Databases & Tools:</span>
+                  <div class="cv-tags">
+                    <span class="cv-tag">MySQL</span>
+                    <span class="cv-tag">Git & GitHub</span>
+                    <span class="cv-tag">WebRTC</span>
+                  </div>
+                </div>
+                <div class="cv-skill-category">
+                  <span class="cv-cat-label">Core Concepts:</span>
+                  <div class="cv-tags">
+                    <span class="cv-tag">OOPs</span>
+                    <span class="cv-tag">DBMS</span>
+                    <span class="cv-tag">Networking</span>
+                    <span class="cv-tag">Operating Systems</span>
+                  </div>
+                </div>
+                <div class="cv-skill-category">
+                  <span class="cv-cat-label">Soft Skills:</span>
+                  <div class="cv-tags">
+                    <span class="cv-tag">Problem Solving</span>
+                    <span class="cv-tag">Content Writing</span>
+                    <span class="cv-tag">Multitasking</span>
+                    <span class="cv-tag">Team Collaboration</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Key Projects -->
+            <section class="cv-section">
+              <h2 class="cv-section-title">
+                <span class="cv-sec-icon">🚀</span> Featured Projects
+              </h2>
+              <div class="cv-projects-list">
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">AI Powered Mobile Banking Fraud Detection</h3>
+                    <span class="cv-proj-tech">Python • Machine Learning • MySQL</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Intelligent fraud detection engine monitoring financial transactions in real time. Employs machine
+                    learning algorithms to identify anomalous behavior and transaction risk scores.
+                  </p>
+                </div>
+
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">Software for Checking Current Weather Data of Cities</h3>
+                    <span class="cv-proj-tech">JavaScript • Live API Telemetry • Glassmorphic UI</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Dark-glass meteorological application monitoring real-time weather data of global cities with hourly
+                    temperature trend graphs, 7-day forecasts, and atmospheric telemetry.
+                  </p>
+                </div>
+
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">E-Commerce Product Page with Cart & Payment Integration</h3>
+                    <span class="cv-proj-tech">JavaScript • Cart State System • Payment Gateway</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Modern e-commerce platform with dynamic product showcase, real-time multi-item cart management,
+                    responsive categories, and secure payment gateway integration.
+                  </p>
+                </div>
+
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">Real-Time Chat Application</h3>
+                    <span class="cv-proj-tech">WebSockets • WebRTC • Node.js</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Enterprise-grade messaging system featuring WebRTC peer session architecture, encrypted session
+                    negotiation, active presence indicators, and group channels.
+                  </p>
+                </div>
+
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">Online Table Booking & Food Ordering Web App</h3>
+                    <span class="cv-proj-tech">HTML • CSS • JavaScript • MySQL</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Full-featured web application with real-time restaurant table reservation, dynamic menu gateway,
+                    price panel, and relational MySQL database.
+                  </p>
+                </div>
+
+                <div class="cv-project-card">
+                  <div class="cv-project-head">
+                    <h3 class="cv-proj-name">Desktop Office & Student Utility Suite</h3>
+                    <span class="cv-proj-tech">Python (Tkinter) • MySQL</span>
+                  </div>
+                  <p class="cv-proj-desc">
+                    Administrative GUI desktop software for educational institutions to manage student records, office
+                    utilities, and structured persistent records.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            <!-- Certifications -->
+            <section class="cv-section">
+              <h2 class="cv-section-title">
+                <span class="cv-sec-icon">📜</span> Certifications & Credentials
+              </h2>
+              <div class="cv-cert-grid">
+                <div class="cv-cert-card">
+                  <h3 class="cv-cert-title">AI-ML Virtual Internship (Jan - Mar 2026)</h3>
+                  <p class="cv-cert-org">Google for Developers, EduSkills & AICTE (Certificate ID: 4619af18c71144a054ce
+                    • Grade O)</p>
+                </div>
+                <div class="cv-cert-card">
+                  <h3 class="cv-cert-title">National Financial Literacy Program (2024)</h3>
+                  <p class="cv-cert-org">NISM & SEBI (Securities and Exchange Board of India)</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- Embedded Raw PDF View (Optional / Direct) -->
+        <div class="resume-pdf-view" id="resumePdfView" style="display: none;">
+          <iframe id="modalResumeIframe" src="assets/Aryan_Kumar_Resume.pdf#view=FitH"
+            title="Aryan Kumar Official PDF Resume" class="resume-modal-iframe"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS Frosted Glass Certificate Modal Sheet -->
+  <div class="ios-modal-backdrop cert-modal-backdrop" id="certModal" aria-hidden="true">
+    <div class="ios-modal-sheet cert-modal-sheet">
+      <!-- iOS Pill Handle -->
+      <div class="ios-handle-bar"></div>
+
+      <!-- Close Circle Button -->
+      <button class="ios-close-btn" id="closeCertModalBtn" aria-label="Close Certificate Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Top Bar -->
+      <div class="cert-modal-top">
+        <div class="cert-modal-title-group">
+          <span class="modal-subtag">Oracle Academy • Galgotias University</span>
+          <h3 class="cert-modal-heading">Database Programming with SQL — Award of Completion</h3>
+        </div>
+        <div class="cert-modal-top-actions">
+          <a href="assets/Aryan_Kumar_Oracle_SQL_Certificate.pdf" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline btn-sm" id="certOpenNewTabBtn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>Open PDF</span>
+          </a>
+          <a href="assets/Aryan_Kumar_Oracle_SQL_Certificate.pdf" download="Aryan_Kumar_Oracle_SQL_Certificate.pdf"
+            class="btn btn-primary btn-sm" id="certDownloadBtn">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download PDF</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Modal Certificate Display Viewport -->
+      <div class="cert-modal-viewport">
+        <!-- Live Certificate Image -->
+        <div class="cert-display-card" id="certDisplayCard">
+          <img src="assets/sql-certificate.jpg" alt="Oracle Academy - Database Programming with SQL - Aryan Kumar"
+            class="cert-full-img" id="certFullImg">
+
+          <!-- Fallback Vector Frame if image fails -->
+          <div class="cert-vector-frame" id="certVectorBackup" style="display: none;">
+            <div class="cert-frame-inner">
+              <div class="cert-watermark-bg">ORACLE</div>
+              <div class="cert-vector-header">
+                <div class="cert-seal-badge">
+                  <span class="seal-icon">🏅</span>
+                  <span class="seal-ring"></span>
+                </div>
+                <div class="cert-vector-heading-text">
+                  <span class="cert-kicker">ORACLE ACADEMY & GALGOTIAS UNIVERSITY</span>
+                  <h2 class="cert-main-title">Database Programming with SQL</h2>
+                  <span class="cert-attribution">Award of Completion Presented to</span>
+                </div>
+              </div>
+
+              <div class="cert-recipient-name">Aryan Kumar</div>
+
+              <p class="cert-body-desc">
+                For Satisfactory Completion of All Coursework in
+                <strong>Database Programming with SQL</strong> on the 17th of June, 2025.
+                <br><em>Oracle Academy Instructor: Anshul Khanna</em>
+              </p>
+
+              <div class="cert-meta-cards-row">
+                <div class="cert-meta-item">
+                  <span class="meta-label">Issuer</span>
+                  <span class="meta-value">Oracle Academy</span>
+                </div>
+                <div class="cert-meta-item">
+                  <span class="meta-label">Credential Status</span>
+                  <span class="meta-value status-active">✓ Award of Completion</span>
+                </div>
+                <div class="cert-meta-item">
+                  <span class="meta-label">Awardee</span>
+                  <span class="meta-value">Aryan Kumar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS Frosted Glass Certificate Modal Sheet - Google AI-ML Virtual Internship -->
+  <div class="ios-modal-backdrop cert-modal-backdrop" id="certModalGoogle" aria-hidden="true">
+    <div class="ios-modal-sheet cert-modal-sheet">
+      <!-- iOS Pill Handle -->
+      <div class="ios-handle-bar"></div>
+
+      <!-- Close Circle Button -->
+      <button class="ios-close-btn" id="closeGoogleCertModalBtn" aria-label="Close Google Certificate Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Top Bar -->
+      <div class="cert-modal-top">
+        <div class="cert-modal-title-group">
+          <span class="modal-subtag">Google for Developers • EduSkills Foundation • AICTE</span>
+          <h3 class="cert-modal-heading">AI-ML Virtual Internship — Verified Certificate</h3>
+        </div>
+        <div class="cert-modal-top-actions">
+          <a href="assets/Aryan_Kumar_Google_AIML_Certificate.pdf" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline btn-sm">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>Open PDF</span>
+          </a>
+          <a href="assets/Aryan_Kumar_Google_AIML_Certificate.pdf" download="Aryan_Kumar_Google_AIML_Certificate.pdf"
+            class="btn btn-primary btn-sm">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download PDF</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Modal Certificate Display Viewport -->
+      <div class="cert-modal-viewport">
+        <!-- Direct Embedded PDF Viewer -->
+        <div class="cert-pdf-viewport" style="margin-bottom: 24px;">
+          <iframe src="assets/Aryan_Kumar_Google_AIML_Certificate.pdf#view=FitH"
+            title="Google for Developers AI-ML Virtual Internship Official Certificate"
+            class="cert-modal-iframe"></iframe>
+        </div>
+
+        <!-- Official Accredited Credential Breakdown Card -->
+        <div class="cert-display-card">
+          <div class="cert-vector-frame">
+            <div class="cert-frame-inner">
+              <div class="cert-watermark-bg">GOOGLE</div>
+              <div class="cert-vector-header">
+                <div class="cert-vector-seal">
+                  <div class="seal-ring"></div>
+                  <span class="seal-icon">🏆</span>
+                </div>
+                <div class="cert-vector-auth">
+                  <span class="cert-kicker">MINISTRY OF EDUCATION • AICTE • EDUSKILLS</span>
+                  <h4 class="cert-canonical-title">Certificate of Virtual Internship — AI-ML</h4>
+                  <p class="cert-auth-desc">Supported By: India Edu Program • Google for Developers</p>
+                </div>
+              </div>
+
+              <div class="cert-vector-body">
+                <p class="cert-recipient-intro">This is to certify that</p>
+                <h3 class="cert-recipient-name">Aryan kumar</h3>
+                <p class="cert-recipient-inst">Galgotias University</p>
+                <p class="cert-statement">
+                  has successfully completed the 10-weeks <strong>AI-ML Virtual Internship</strong> during
+                  <strong>January - March 2026</strong> with <strong>Grade O (Outstanding: 90-100)</strong>.
+                </p>
+              </div>
+
+              <div class="cert-vector-footer">
+                <div class="cert-meta-pair">
+                  <span class="meta-label">Certificate ID</span>
+                  <span class="meta-value font-mono">4619af18c71144a054ce</span>
+                </div>
+                <div class="cert-meta-pair">
+                  <span class="meta-label">Student ID</span>
+                  <span class="meta-value font-mono">STU697233451ef631769091909</span>
+                </div>
+                <div class="cert-meta-pair">
+                  <span class="meta-label">Performance Grade</span>
+                  <span class="meta-value" style="color: var(--primary);">Grade O (90-100)</span>
+                </div>
+                <div class="cert-meta-pair">
+                  <span class="meta-label">Signatories</span>
+                  <span class="meta-value">Google, AICTE, EduSkills</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS Frosted Glass Certificate Modal Sheet - NISM & SEBI -->
+  <div class="ios-modal-backdrop cert-modal-backdrop" id="certModalSebi" aria-hidden="true">
+    <div class="ios-modal-sheet cert-modal-sheet">
+      <!-- iOS Pill Handle -->
+      <div class="ios-handle-bar"></div>
+
+      <!-- Close Circle Button -->
+      <button class="ios-close-btn" id="closeSebiCertModalBtn" aria-label="Close SEBI Certificate Preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Top Bar -->
+      <div class="cert-modal-top">
+        <div class="cert-modal-title-group">
+          <span class="modal-subtag">NISM & SEBI • Regulatory Accreditation</span>
+          <h3 class="cert-modal-heading">National Financial Literacy Program — Certificate of Achievement</h3>
+        </div>
+      </div>
+
+      <!-- Modal Certificate Display Viewport -->
+      <div class="cert-modal-viewport">
+        <div class="cert-display-card">
+          <div class="cert-vector-frame">
+            <div class="cert-frame-inner">
+              <div class="cert-watermark-bg">SEBI • NISM</div>
+              <div class="cert-vector-header">
+                <div class="cert-seal-badge cert-seal-gold">
+                  <span class="seal-icon">🏛️</span>
+                  <span class="seal-ring"></span>
+                </div>
+                <div class="cert-vector-heading-text">
+                  <span class="cert-kicker">SECURITIES AND EXCHANGE BOARD OF INDIA & NISM</span>
+                  <h2 class="cert-main-title">National Financial Literacy Program</h2>
+                  <span class="cert-attribution">Certificate of Achievement Presented to</span>
+                </div>
+              </div>
+
+              <div class="cert-recipient-name">Aryan Kumar</div>
+
+              <p class="cert-body-desc">
+                For Satisfactory Completion and Demonstrated Knowledge in the
+                <strong>National Financial Literacy Program (2024)</strong> organized under regulatory standards.
+              </p>
+
+              <div class="cert-meta-cards-row">
+                <div class="cert-meta-item">
+                  <span class="meta-label">Authority</span>
+                  <span class="meta-value">NISM & SEBI</span>
+                </div>
+                <div class="cert-meta-item">
+                  <span class="meta-label">Credential Status</span>
+                  <span class="meta-value status-active">✓ National Certification</span>
+                </div>
+                <div class="cert-meta-item">
+                  <span class="meta-label">Awardee</span>
+                  <span class="meta-value">Aryan Kumar</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <path d="M18 15l-6-6-6 6" />
+    </svg>
+  </button>
+
+  <script src="js/script.js"></script>
+  <!-- Floating Toast Notification -->
+  <div class="toast-notification" id="toastNotification" aria-live="polite">
+    <span class="toast-icon">✓</span>
+    <span class="toast-message" id="toastMessage">Copied to clipboard!</span>
+  </div>
+
+</body>
+
+</html>
